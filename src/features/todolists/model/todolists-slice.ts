@@ -8,9 +8,6 @@ export const todolistsSlice = createAppSlice({
   selectors: {
     selectTodolists: (state) => state,
   },
-  extraReducers: (builder) => {
-    builder
-  },
   reducers: (create) => ({
     fetchTodolistsTC: create.asyncThunk(
       async (_, thunkAPI) => {
